@@ -106,7 +106,7 @@
     },
     "tiktok": {
       "type": "http",
-      "url": "https://business-api.tiktok.com/open_mcp/tt-ads-mcp-layer"
+      "url": "https://business-api.tiktok.com/open_mcp/tt-ads-mcp-layer-anthropic"
     },
     "trello": {
       "type": "http",
