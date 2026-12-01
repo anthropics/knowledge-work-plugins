@@ -1,5 +1,7 @@
 # Knowledge Work Plugins
 
+[ **English** | [中文](README.zh.md) ]
+
 Plugins that turn Claude into a specialist for your role, team, and company. Built for [Claude Cowork](https://claude.com/product/cowork), also compatible with [Claude Code](https://claude.com/product/claude-code).
 
 ## Why Plugins
