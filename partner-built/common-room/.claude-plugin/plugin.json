@@ -1,9 +1,11 @@
 {
   "name": "common-room",
-  "version": "1.0.0",
-  "description": "Turn Common Room into your GTM copilot. Research accounts and contacts, prep for calls with attendee profiles and talking points, and draft personalized outreach across email, LinkedIn, and phone. Build targeted prospect lists, generate weekly briefings for every upcoming call, and create strategic account plans — all grounded in real signal data from product usage, engagement and intent signals, so every output reflects what's actually happening in your accounts.",
+  "version": "1.1.1",
+  "description": "Embed complete buyer intelligence directly within Claude, and act on it. Research accounts and contacts, surface buying signals, and browse activity history - all through natural language. Build prospect lists of net-new companies by industry, size, tech stack, or location. Filter and sort contacts by segment, role, lead score, or website visits. Enroll contacts in sequences or campaigns, add them to call lists, or export them to your CRM, then check the result for every contact. Report on your team's activity and tie it to pipeline. Every result is grounded in real context, real prioritization, and real revenue opportunity directly from your CRM fields, scores, enrichment, and signals - so you always know what's actually happening in your accounts. Outreach and CRM actions run only after a workspace admin allows them, and Claude asks before each one.",
+  "privacyPolicyUrl": "https://www.commonroom.io/privacy-policy/",
+  "icon": "./.claude-plugin/icon.png",
   "author": {
     "name": "Common Room"
   },
-  "keywords": ["common-room", "sales", "gtm", "account-research", "prospecting", "outreach"]
+  "keywords": ["common-room", "sales", "gtm", "account-research", "prospecting", "outreach", "sequences", "champions", "analytics", "attribution"]
 }
