@@ -517,7 +517,7 @@
         "url": "https://github.com/carta/plugins.git",
         "path": "plugins/carta-cap-table",
         "ref": "main",
-        "sha": "43e49ed3c0cae18cbda4cdad94756ac85d50190b"
+        "sha": "14a6de9f02eb3fad7eef310e0e8b7c1cf4646f3d"
       },
       "homepage": "https://carta.com"
     },
@@ -530,7 +530,7 @@
         "url": "https://github.com/carta/plugins.git",
         "path": "plugins/carta-crm",
         "ref": "main",
-        "sha": "43e49ed3c0cae18cbda4cdad94756ac85d50190b"
+        "sha": "14a6de9f02eb3fad7eef310e0e8b7c1cf4646f3d"
       },
       "homepage": "https://carta.com"
     },
