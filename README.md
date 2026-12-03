@@ -1,5 +1,8 @@
 # Knowledge Work Plugins
 
+> [!IMPORTANT]
+> **This repository only hosts Anthropic's own plugins.** `.claude-plugin/marketplace.json` is not the list of all Claude plugins. Find plugins at [claude.ai/plugins](https://claude.ai/plugins) and submit yours at [claude.ai/directory/manage](https://claude.ai/directory/manage). Pull requests here are not actively maintained.
+
 Plugins that turn Claude into a specialist for your role, team, and company. Built for [Claude Cowork](https://claude.com/product/cowork), also compatible with [Claude Code](https://claude.com/product/claude-code).
 
 ## Why Plugins
@@ -77,4 +80,4 @@ As your team builds and shares plugins, Claude becomes a cross-functional expert
 
 ## Contributing
 
-Plugins are just markdown files. Fork the repo, make your changes, and submit a PR.
+Pull requests to this repository are not actively maintained. To publish your own plugin, submit it at [claude.ai/directory/manage](https://claude.ai/directory/manage).
