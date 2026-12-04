@@ -517,7 +517,7 @@
         "url": "https://github.com/carta/plugins.git",
         "path": "plugins/carta-cap-table",
         "ref": "main",
-        "sha": "14a6de9f02eb3fad7eef310e0e8b7c1cf4646f3d"
+        "sha": "d5e41bcb23bc180f7dc43e1cefd67dd6485768f2"
       },
       "homepage": "https://carta.com"
     },
@@ -530,7 +530,7 @@
         "url": "https://github.com/carta/plugins.git",
         "path": "plugins/carta-crm",
         "ref": "main",
-        "sha": "14a6de9f02eb3fad7eef310e0e8b7c1cf4646f3d"
+        "sha": "d5e41bcb23bc180f7dc43e1cefd67dd6485768f2"
       },
       "homepage": "https://carta.com"
     },
@@ -543,7 +543,7 @@
         "url": "https://github.com/carta/plugins.git",
         "path": "plugins/carta-investors",
         "ref": "main",
-        "sha": "6ab81016389cac69e03ed79114d75f31bc8e7bfd"
+        "sha": "d5e41bcb23bc180f7dc43e1cefd67dd6485768f2"
       },
       "homepage": "https://carta.com"
     },
