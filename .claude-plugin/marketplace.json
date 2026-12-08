@@ -1274,7 +1274,7 @@
     {
       "name": "intuit-quickbooks",
       "displayName": "[Retiring] Intuit QuickBooks",
-      "description": "This connector is retiring. It will be removed from the directory on Dec 22, 2026 and will stop working in January 2027. To keep using QuickBooks in Claude, connect Intuit QuickBooks. Accountants: connect Intuit Accountant Suite [Beta]. Once connected, migrate your automations and skills and then disconnect from [Retiring] Intuit QuickBooks. QuickBooks turns your business's financial data into clear, decision-ready insights, and now takes action on it too.",
+      "description": "This connector is retiring. It leaves the directory on Dec 22, 2026 and stops working in January 2027. To keep using QuickBooks in Claude, connect Intuit QuickBooks, or Intuit Accountant Suite [Beta] if you're an accountant. Then move your automations and skills over and disconnect this connector. Until it retires, you can still send invoices, estimates and payment links, and get reports, bills, customers, payroll and loan details.",
       "category": "finance",
       "source": {
         "source": "url",
