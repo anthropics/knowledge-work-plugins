@@ -1273,13 +1273,13 @@
     },
     {
       "name": "intuit-quickbooks",
-      "displayName": "Intuit QuickBooks",
-      "description": "QuickBooks business insights and actions: financial health briefings across P&L, cash flow, balance sheet and A/R, industry benchmarking, payroll cost analysis, overdue-invoice reminders, estimate/invoice drafting from email, payroll onboarding and base-pay changes (with confirmation), and QuickBooks Capital lending guidance. Requires the Intuit QuickBooks connector.",
+      "displayName": "[Retiring] Intuit QuickBooks",
+      "description": "This connector is retiring. It will be removed from the directory on Dec 22, 2026 and will stop working in January 2027. To keep using QuickBooks in Claude, connect Intuit QuickBooks. Accountants: connect Intuit Accountant Suite [Beta]. Once connected, migrate your automations and skills and then disconnect from [Retiring] Intuit QuickBooks. QuickBooks turns your business's financial data into clear, decision-ready insights, and now takes action on it too.",
       "category": "finance",
       "source": {
         "source": "url",
         "url": "https://github.com/intuit/quickbooks-claude-plugin.git",
-        "sha": "c8daa17a64d4d0fdeabdf0516524f72549b6ad19"
+        "sha": "f7c174f80a13b61aabb10a6f589227c5718f260a"
       },
       "homepage": "https://github.com/intuit/quickbooks-claude-plugin"
     },
