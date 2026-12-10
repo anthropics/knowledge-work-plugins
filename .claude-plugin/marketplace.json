@@ -1470,6 +1470,20 @@
         "sha": "41cb943db7f96e33f0255f46c882742cb92cb909"
       },
       "homepage": "https://govtribe.com"
+    },
+    {
+      "name": "eol-check",
+      "displayName": "Still Supported",
+      "description": "Are your project's runtimes and base images past or near end of life? Dates from endoflife.date, a score and a fix for each miss. Free, no account.",
+      "category": "development",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/flisk-sh/eol-check.git",
+        "path": "plugins/eol-check",
+        "ref": "main",
+        "sha": "1691aa4a28a0d32922dd77b93c326f720575c833"
+      },
+      "homepage": "https://eol-check.flisk.si"
     }
   ]
 }
