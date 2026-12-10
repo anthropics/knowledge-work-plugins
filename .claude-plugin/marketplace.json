@@ -1470,6 +1470,20 @@
         "sha": "41cb943db7f96e33f0255f46c882742cb92cb909"
       },
       "homepage": "https://govtribe.com"
+    },
+    {
+      "name": "readme-checker",
+      "displayName": "README Checker",
+      "description": "Improve your README. Get a score out of 100 and a fix for each problem, with the line to change. Free, no account.",
+      "category": "development",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/flisk-sh/readme-score.git",
+        "path": "plugins/readme-checker",
+        "ref": "main",
+        "sha": "23133ccdea3d3e0fdb8bb6b533d73aff8007ff0b"
+      },
+      "homepage": "https://readme.flisk.si"
     }
   ]
 }
