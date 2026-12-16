@@ -9,7 +9,6 @@ description: >
   first," or asks about their pipeline. An ask that wants the ranked leads
   turned into a call list with time blocked on the calendar routes to
   /call-list, which runs this skill first and then books the time.
-allowed-tools: Read, WebFetch
 ---
 
 # Lead Triage

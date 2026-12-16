@@ -6,7 +6,6 @@ description: >
   content brief: what to push, what offers to run, what to hold. Strategic
   output only — no calendars or assets. Use when the user asks what to post,
   wants a content plan, asks what's selling, or what to promote this month.
-allowed-tools: Read, WebFetch
 ---
 
 # Content Strategy

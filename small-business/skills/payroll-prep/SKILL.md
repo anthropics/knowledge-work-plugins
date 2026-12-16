@@ -14,7 +14,6 @@ description: >
   clock out," "how many hours did the crew put in," "why is payroll so high
   this week," "I need to pay the guys Friday" — and use it after
   cash-flow-snapshot when the owner is worried about whether payroll clears.
-allowed-tools: Read, WebFetch
 ---
 
 # Payroll Prep

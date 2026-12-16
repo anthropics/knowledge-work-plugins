@@ -14,7 +14,6 @@ description: >
   cracks," "handle my inbound," "respond to this lead," or "we lose people
   because nobody gets back fast enough." Reach for it for a single unanswered
   inquiry as readily as for a standing setup.
-allowed-tools: Read, WebFetch
 ---
 
 # Speed to Lead

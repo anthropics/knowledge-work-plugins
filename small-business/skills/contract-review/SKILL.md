@@ -8,7 +8,6 @@ description: >
   outputs a marked-up redline as a separate DOCX. Use when the user says
   "review this contract," "what am I signing," "red flags," "flag any concerns,"
   "check the payment terms," or uploads/forwards a contract or legal agreement.
-allowed-tools: Read, WebFetch
 ---
 
 # Contract Review

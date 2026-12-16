@@ -13,7 +13,6 @@ description: >
   the user says "draft a response," "answer this customer," "where's my order,"
   "I want a refund," "check my orders," or "anything about to blow up."
 compatibility: "Works from pasted or forwarded text alone. Atlassian, HubSpot, Mail, PayPal, Shopify, Square, Stripe, Zoho Desk all optional and deepen the workflow."
-allowed-tools: Read, WebFetch
 ---
 
 # Ticket Deflector

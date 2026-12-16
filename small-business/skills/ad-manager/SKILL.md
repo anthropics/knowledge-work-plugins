@@ -13,7 +13,6 @@ description: >
   my ROI on ads," "I'm spending money on Facebook and I don't know what I'm
   getting," "should I turn this campaign off," "my cost per lead is going up,"
   "write me a new ad," "who should I be targeting," or "the ad guy quit."
-allowed-tools: Read, WebFetch
 ---
 
 # Ad Manager
