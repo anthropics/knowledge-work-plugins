@@ -1,6 +1,6 @@
 ---
 name: data-visualization
-description: Create effective data visualizations with Python (matplotlib, seaborn, plotly). Use when building charts, choosing the right chart type for a dataset, creating publication-quality figures, or applying design principles like accessibility and color theory.
+description: Create effective data visualizations with Python (matplotlib, seaborn, plotly). Use when building charts, choosing the right chart type for a dataset, creating publication-quality figures, applying design principles like accessibility and color theory, or turning a finding into a chart, slide or short report for a specific audience.
 user-invocable: false
 ---
 
@@ -248,6 +248,7 @@ fig.show()
 - **Diverging data**: Use a two-hue gradient with neutral midpoint for data with a meaningful center
 - **Categorical data**: Use distinct hues, maximum 6-8 before it gets confusing
 - **Avoid red/green only**: 8% of men are red-green colorblind. Use blue/orange as primary pair
+- **Color follows meaning, not direction**: A fall in wait time is good; a fall in revenue is not. If you can't tell which direction is good, use a neutral accent and describe the change without calling it success or failure
 
 ### Typography
 
@@ -255,6 +256,8 @@ fig.show()
 - **Subtitle adds context**: Date range, filters applied, data source
 - **Axis labels are readable**: Never rotated 90 degrees if avoidable. Shorten or wrap instead
 - **Data labels add precision**: Use on key points, not every single bar
+- **Label the endpoints**: On a trend, label the first and last values so the change reads without the axis
+- **Keep caveats beside the claim**: If a qualification (partial period, estimate, small sample) could change the decision, place it next to the title or annotation, not in a footnote
 - **Annotation highlights**: Call out specific points with text annotations
 
 ### Layout
@@ -271,6 +274,18 @@ fig.show()
 - **Consistent scales across panels**: When comparing multiple charts, use the same axis range
 - **Show uncertainty**: Error bars, confidence intervals, or ranges when data is uncertain
 - **Label your axes**: Never make the reader guess what the numbers mean
+
+## Telling the Story
+
+Use when a chart must support a decision (executive slides, data stories, chart makeovers). Skip for plain exploration. Based on the public teaching of [Storytelling with Data](https://www.storytellingwithdata.com/).
+
+- **Ask first**: If the decision or the reader is unclear, ask one question before charting (e.g. "What decision should this chart support, and who will read it?"). Reuse the answer for later charts.
+- **One message**: Write one sentence with the finding, the evidence and the consequence. Use it as the title. Mark the consequence as a proposal, not a measured fact.
+- **Check the evidence**: Confirm unit, period, denominator and missing data. Test the strongest competing explanation (for example, split by segment). Don't invent missing data.
+- **One focus**: One accent color on the decisive evidence, neutral gray for context. Prefer direct labels to a legend.
+- **Time and forecasts**: Use real elapsed time. Mark partial periods and breaks. Never fill gaps with zero. Draw observed data solid and projections dashed.
+- **Check before delivering**: Look at a thumbnail, then at reading size. Keep colors and labels the same across charts after sorting or filtering. Trace every number to the data. Never claim a human review or test that did not happen.
+- Keep third-party logos and branding out of the chart.
 
 ## Accessibility Considerations
 
