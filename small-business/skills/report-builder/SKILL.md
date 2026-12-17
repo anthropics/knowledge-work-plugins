@@ -13,7 +13,6 @@ description: >
   monthly," "build me a report on," "same report as last time," or "put together
   a KPI dashboard." Reach for it even when the owner names the metrics without
   using the word report.
-allowed-tools: Read, WebFetch
 ---
 
 # Report Builder

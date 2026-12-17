@@ -1,6 +1,6 @@
 {
   "mcpServers": {
-    "airwallex-agentos": {
+    "airwallex": {
       "type": "http",
       "url": "https://mcp.airwallex.com/mcp"
     },
@@ -8,9 +8,9 @@
       "type": "http",
       "url": "https://mcp.apollo.io/mcp"
     },
-    "atlassian-rovo": {
+    "atlassian": {
       "type": "http",
-      "url": "https://mcp.atlassian.com/v1/mcp"
+      "url": "https://mcp.atlassian.com/v2/mcp"
     },
     "canva": {
       "type": "http",
@@ -106,7 +106,7 @@
     },
     "tiktok": {
       "type": "http",
-      "url": "https://business-api.tiktok.com/open_mcp/tt-ads-mcp-layer"
+      "url": "https://business-api.tiktok.com/open_mcp/tt-ads-mcp-layer-anthropic"
     },
     "trello": {
       "type": "http",

@@ -12,7 +12,6 @@ description: >
   this," "pull data out of my field service software," "I use ServiceTrade and
   it's not on the list," or "is there any way to get at this data." Reach for
   it whenever an unsupported system is blocking something else.
-allowed-tools: Read, WebFetch, ToolSearch
 ---
 
 # Build Connector

@@ -13,7 +13,6 @@ description: >
   reconcile, no packet," "what's missing from the books," "flag the
   duplicates and missing receipts," or "write the P&L narrative for this
   month."
-allowed-tools: Read, WebFetch
 ---
 
 # Month End Prep

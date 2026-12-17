@@ -13,7 +13,6 @@ description: >
   only when the owner says the period's books are already closed: "books are
   closed, now do the 1099s," "run the quarterly estimate off the closed
   numbers," or "just the contractor W-9 list."
-allowed-tools: Read, WebFetch
 ---
 
 # Tax Season Organizer

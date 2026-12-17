@@ -12,7 +12,6 @@ description: >
   ask for," "build me an agent," "automate this for me," "turn this into a
   workflow," or "I want this to happen every Monday." Reach for it when they
   describe a routine, even without asking for automation.
-allowed-tools: Read, WebFetch
 ---
 
 # Build Agent

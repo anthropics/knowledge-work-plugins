@@ -9,7 +9,6 @@ description: >
   request to recruit for a position. When in doubt, trigger — covers the full
   hiring workflow from job post through DocuSign envelope creation via browser.
   Does NOT screen or rank applicants.
-allowed-tools: Read, WebFetch
 ---
 
 # Job Post Builder
