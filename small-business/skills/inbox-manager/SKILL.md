@@ -12,7 +12,6 @@ description: >
   "did I miss anything," "who am I supposed to get back to," "draft a reply to
   this," or "catch me up on my mail." Reach for it for one forwarded message as
   readily as for a whole morning's backlog.
-allowed-tools: Read, WebFetch
 ---
 
 # Inbox Manager

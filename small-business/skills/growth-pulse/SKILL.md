@@ -11,7 +11,6 @@ description: >
   moving, or says anything like "is my marketing working," "growth check,"
   "how's the funnel," or "where should I put my money next month." Reach for it
   even when the owner names a single channel rather than growth overall.
-allowed-tools: Read, WebFetch
 ---
 
 # Growth Pulse

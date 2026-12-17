@@ -14,7 +14,6 @@ description: >
   reviews," "how do I respond to this one-star," "our rating dropped," "which
   customers have gone quiet," "who hasn't ordered in a while," "how do I win
   them back," or "are customers happy."
-allowed-tools: Read, WebFetch
 ---
 
 # Review and Reputation

@@ -13,7 +13,6 @@ description: >
   "build the campaign from the plan we approved." For day-to-day posting with
   no brief — "I need to post more," "what should we post" — use
   social-content-engine instead; it owns the standing calendar.
-allowed-tools: Read, WebFetch
 ---
 
 # Canva Creator

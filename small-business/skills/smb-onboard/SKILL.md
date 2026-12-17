@@ -8,7 +8,6 @@ description: >
   cadence. Use when the owner is getting started or says any of: "set me up,"
   "setup," "help me get set up," "get started," "help me get started," "get me
   started," "what can you do," "I'm new to this," or is in their first session.
-allowed-tools: Read, WebFetch
 ---
 
 # SMB Onboard

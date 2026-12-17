@@ -10,7 +10,6 @@ description: >
   hosted pay link included where one exists. Use when the user asks "who
   owes me money," mentions overdue invoices, or wants to follow up on
   unpaid invoices.
-allowed-tools: Read, WebFetch
 ---
 
 # Invoice Chase

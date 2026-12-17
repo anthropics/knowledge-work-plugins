@@ -15,7 +15,6 @@ description: >
   no." Reach
   for it when the owner mentions applicants, resumes, candidates, or being
   buried in a hiring inbox.
-allowed-tools: Read, WebFetch
 ---
 
 # Hiring Screener

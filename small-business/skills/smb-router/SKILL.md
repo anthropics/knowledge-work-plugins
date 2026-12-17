@@ -8,7 +8,6 @@ description: >
   context. Trigger whenever the owner asks "what can you do," "help me with my
   business," "what should I focus on," "I don't know where to start," or any
   open-ended business request that doesn't clearly match a single skill.
-allowed-tools: Read, WebFetch
 ---
 
 # SMB Router

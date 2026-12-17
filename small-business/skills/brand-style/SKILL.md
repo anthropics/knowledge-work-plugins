@@ -12,7 +12,6 @@ description: >
   reports match our new look," "change how you give me reports," "I want Word
   docs instead," or anything about the look or format of what the plugin
   hands them.
-allowed-tools: Read, WebFetch
 ---
 
 # Brand Style

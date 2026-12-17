@@ -13,7 +13,6 @@ description: >
   in ChatGPT," "make my website AI friendly," "SEO audit," "GEO," "AEO," "AI
   search visibility," "my competitor ranks above me," "fix my product
   listings," or "I asked an AI about my industry and we weren't in the answer."
-allowed-tools: Read, WebFetch
 ---
 
 # SEO and AI Visibility

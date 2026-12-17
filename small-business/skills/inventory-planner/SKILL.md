@@ -14,7 +14,6 @@ description: >
   out," "what should I order this month," "we keep running out of filters,"
   "how much cash is sitting in the warehouse," "what is not moving," or "draft
   a PO for my supplier."
-allowed-tools: Read, WebFetch
 ---
 
 # Inventory Planner

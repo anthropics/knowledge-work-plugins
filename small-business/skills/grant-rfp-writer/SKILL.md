@@ -13,7 +13,6 @@ description: >
   grants we qualify for," "should we bid this," "draft the response to this
   RFP," "we've got 50 solicitations to filter," "what's due on the federal
   grant," or "help me write the proposal narrative."
-allowed-tools: Read, WebFetch
 ---
 
 # Grant and RFP Writer

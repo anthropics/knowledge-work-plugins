@@ -12,7 +12,6 @@ description: >
   "what do I say to them," "I need a sequence for this list," "nudge the people
   who didn't reply," or "write it but don't make it sound like a robot." Reach
   for it whenever outreach copy is the deliverable, even for a single message.
-allowed-tools: Read, WebFetch
 ---
 
 # Outreach Composer
