@@ -1470,6 +1470,20 @@
         "sha": "41cb943db7f96e33f0255f46c882742cb92cb909"
       },
       "homepage": "https://govtribe.com"
+    },
+    {
+      "name": "ai-search-checker",
+      "displayName": "AI Search Checker",
+      "description": "Check your AI visibility: can ChatGPT, Claude and Perplexity read your website? A score out of 100 and a fix for each problem. Free, no account.",
+      "category": "productivity",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/flisk-sh/citable.git",
+        "path": "plugins/ai-search-checker",
+        "ref": "main",
+        "sha": "352e22244d88d36783302d95af366976f278ca5e"
+      },
+      "homepage": "https://citable.flisk.si"
     }
   ]
 }
