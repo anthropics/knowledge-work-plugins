@@ -1470,6 +1470,20 @@
         "sha": "41cb943db7f96e33f0255f46c882742cb92cb909"
       },
       "homepage": "https://govtribe.com"
+    },
+    {
+      "name": "link-preview",
+      "displayName": "Link Preview Check",
+      "description": "Why does a shared link look broken in Slack, X, LinkedIn, WhatsApp and more? A score out of 100 and the meta tags to paste. Free, no account.",
+      "category": "development",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/flisk-sh/link-preview.git",
+        "path": "plugins/link-preview",
+        "ref": "main",
+        "sha": "3c18c2141a912f60209eeac86098d3cbe1bb39cb"
+      },
+      "homepage": "https://link-preview.flisk.si"
     }
   ]
 }
