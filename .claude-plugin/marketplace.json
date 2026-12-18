@@ -1200,7 +1200,7 @@
         "url": "https://github.com/anthropics/claude-plugins-official.git",
         "path": "plugins/security-guidance",
         "ref": "main",
-        "sha": "f75f5b25ae94f4332be4ff5f18435741d2589bdb"
+        "sha": "c976f697a0dd0ea98e9836908c6954f490674239"
       },
       "homepage": "https://github.com/anthropics/claude-plugins-official/tree/main/plugins/security-guidance"
     },
