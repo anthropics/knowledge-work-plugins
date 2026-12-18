@@ -1470,6 +1470,20 @@
         "sha": "41cb943db7f96e33f0255f46c882742cb92cb909"
       },
       "homepage": "https://govtribe.com"
+    },
+    {
+      "name": "flisk",
+      "displayName": "Flisk App Builder",
+      "description": "Tell your AI what app you want (an online shop, a website, a booking app, an AI helper) and it builds the whole app and runs it on your own computer with one command.",
+      "category": "development",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/flisk-sh/flisk-cli.git",
+        "path": "plugins/flisk-claude",
+        "ref": "main",
+        "sha": "42c187382d467947a472010c52ff5f1b3dae6bdb"
+      },
+      "homepage": "https://flisk.sh"
     }
   ]
 }
