@@ -1470,6 +1470,20 @@
         "sha": "41cb943db7f96e33f0255f46c882742cb92cb909"
       },
       "homepage": "https://govtribe.com"
+    },
+    {
+      "name": "pin-check",
+      "displayName": "Actions Pin Check",
+      "description": "Are your GitHub Actions pinned to commit SHAs? The current SHA for each tag or branch, the replacement line and a score. Free, no account.",
+      "category": "security",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/flisk-sh/pin-check.git",
+        "path": "plugins/pin-check",
+        "ref": "main",
+        "sha": "db41f92f7efcd3194cb8b5a6937871fa7f78d8b0"
+      },
+      "homepage": "https://pin-check.flisk.si"
     }
   ]
 }
