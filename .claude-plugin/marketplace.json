@@ -1470,6 +1470,20 @@
         "sha": "41cb943db7f96e33f0255f46c882742cb92cb909"
       },
       "homepage": "https://govtribe.com"
+    },
+    {
+      "name": "mail-score",
+      "displayName": "Email Domain Score",
+      "description": "Why does mail go to spam, or can someone send as your domain? Checks MX, SPF, DKIM, DMARC, MTA-STS and TLS-RPT: a score out of 100 and the records to add. Free, no account.",
+      "category": "security",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/flisk-sh/mail-score.git",
+        "path": "plugins/mail-score",
+        "ref": "main",
+        "sha": "2adc1f67259f8c3ae0c140f81aff5343da56df08"
+      },
+      "homepage": "https://mail-score.flisk.si"
     }
   ]
 }
