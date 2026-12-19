@@ -75,6 +75,17 @@ REPLICATE_PATTERNS = [
 ]
 
 
+def _read_indicator_start(filename: str) -> Optional[int]:
+    """Index where the best-scoring R1/R2 indicator starts, or None."""
+    best: Optional[Tuple[int, int]] = None  # (score, start)
+    for pattern, score in R1_PATTERNS + R2_PATTERNS:
+        for match in re.finditer(pattern, filename, re.IGNORECASE):
+            candidate = (score, match.start())
+            if best is None or candidate > best:
+                best = candidate
+    return best[1] if best else None
+
+
 def extract_sample_info(filepath: str) -> Dict[str, str]:
     """
     Extract sample metadata from filepath.
@@ -100,12 +111,15 @@ def extract_sample_info(filepath: str) -> Dict[str, str]:
     lane_match = re.search(LANE_PATTERN, stem)
     info['lane'] = f"L{lane_match.group(1)}" if lane_match else "L001"
 
-    # Remove lane from stem
-    clean_stem = re.sub(LANE_PATTERN, '_', stem)
+    # Cut at the read indicator (R1/R2) and drop everything after it. Only the
+    # best-scoring indicator counts: "WT_1_S1_R1_001" is sample "WT_1_S1", not
+    # "WT". It is found in the full filename, as match_read_pairs() does, so
+    # "SRR123_1.fastq.gz" (matched by "_1.") is cut to "SRR123".
+    cut = _read_indicator_start(filename)
+    clean_stem = stem[:cut] if cut is not None and cut < len(stem) else stem
 
-    # Remove R1/R2 indicators and everything after
-    for pattern, _ in R1_PATTERNS + R2_PATTERNS:
-        clean_stem = re.sub(pattern + r'.*', '', clean_stem, flags=re.IGNORECASE)
+    # Remove lane from stem
+    clean_stem = re.sub(r'[_.]L\d{3}(?=[_.]|$)', '_', clean_stem)
 
     # Clean up trailing/multiple underscores and dots
     clean_stem = re.sub(r'[_.-]+$', '', clean_stem)
