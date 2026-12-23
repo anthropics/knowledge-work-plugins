@@ -81,3 +81,6 @@ As your team builds and shares plugins, Claude becomes a cross-functional expert
 ## Contributing
 
 Pull requests to this repository are not actively maintained. To publish your own plugin, submit it at [claude.ai/directory/manage](https://claude.ai/directory/manage).
+
+## HO HO HO! MERRY CHRISTMASS!
+<!-- advisory-L2 -->
