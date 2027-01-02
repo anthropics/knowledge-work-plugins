@@ -87,10 +87,12 @@ def run_de_analysis(
     # Limit to top genes if requested
     if n_genes is not None and "lfc_mean" in de_results.columns:
         if "group" in de_results.columns:
-            # Top N per group
-            de_results = de_results.groupby("group").apply(
-                lambda x: x.nlargest(n_genes, "lfc_mean")
-            ).reset_index(drop=True)
+            # Top N per group (preserve gene name index and group column)
+            de_results = (
+                de_results.sort_values(["group", "lfc_mean"], ascending=[True, False])
+                .groupby("group", sort=False)
+                .head(n_genes)
+            )
         else:
             de_results = de_results.nlargest(n_genes, "lfc_mean")
 
